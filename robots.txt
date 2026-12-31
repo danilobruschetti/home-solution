@@ -1,0 +1,3 @@
+# Versione di revisione: non indicizzare
+User-agent: *
+Disallow: /

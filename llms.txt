@@ -1,0 +1,29 @@
+# Home Solution
+
+> Home Solution affitta case vacanza in Sardegna e accoglie gli ospiti di persona. Si prenota parlando direttamente con noi, al telefono o su WhatsApp.
+
+- Zona: Sardegna, Italia
+- A chi si rivolge: chi cerca una casa per le vacanze in Sardegna; in misura minore, proprietari di case
+- Come si prenota: per telefono o su WhatsApp, parlando con chi segue le case; nessun pagamento sul sito
+- Accoglienza: di persona, con consegna delle chiavi
+- Prezzi e disponibilità: su richiesta, in base a casa, date e numero di persone
+- Lingue del sito: italiano, inglese, spagnolo
+
+## Pagine
+
+- [Italiano](index.html.md): Case vacanza in Sardegna seguite da persone del posto, con circa cinquant’anni di esperienza. Scrivici le tue date: ti proponiamo la casa giusta.
+- [English](en/index.html.md): Holiday homes in Sardinia looked after by locals with around fifty years’ experience. Send us your dates and we’ll suggest the right house.
+- [Español](es/index.html.md): Casas de vacaciones en Cerdeña al cuidado de gente de la isla, con unos cincuenta años de experiencia. Escríbenos tus fechas y te proponemos la casa adecuada.
+
+## Contatti
+
+- WhatsApp: Da inserire
+- Telefono: Da inserire
+- Email: Da inserire
+
+## Optional
+
+- [Privacy, Italiano](privacy/index.html.md)
+- [Privacy, English](en/privacy/index.html.md)
+- [Privacy, Español](es/privacidad/index.html.md)
+- [Tutti i testi in un file](llms-full.txt)
